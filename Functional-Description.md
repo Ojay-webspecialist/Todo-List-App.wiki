@@ -1,4 +1,4 @@
-# Application Functional Description
+
 ## Application overview
 Todo List App is a simple to use application which allows user to:
 
