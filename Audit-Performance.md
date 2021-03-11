@@ -42,16 +42,18 @@
 | Screenshots  |![best_todo_list_mobile](https://github.com/Ojay-webspecialist/Todo-List-App/blob/master/screenshots/best_todo_list_app_mobile.png)|![best_todo_app_desktop](https://github.com/Ojay-webspecialist/Todo-List-App/blob/master/screenshots/best_todo_list_app_desktop.png)|
 
 
+
+***
+
  Opportunity: 
-> * use http/2 
-> * eliminate render blocking resources
-> * Serve image in next gen format e.g use JPEG 2000, JPEG XRS, WEBP
+> * eliminate render-blocking resources
+
 
 > Diagnostics: 
 > * Avoid chaining critical requests 
 > * Minimize main thread work
 > * Avoid large layout shifts
-
+> * Keep request counts low and transfer sizes small
 
 
 
