@@ -10,11 +10,9 @@ This is a basic to-do JavaScript vanilla app that uses a model-view-controller (
 
 ### What's in this wiki.
 
-* Application overview (Functional description)
-* Program specification
+* Functional description)
 * Technical description
 * Tests
 * Bug fixing
-* Audit
-* Competitor audit
-* Competitor comparison
+* Audit Performance
+
