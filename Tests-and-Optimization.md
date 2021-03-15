@@ -25,3 +25,4 @@ In order to carry out automatic Jasmine testing, writing additional tests to alr
 
 ## Screenshot of the Successful test
 
+![screenshot of test](https://github.com/Ojay-webspecialist/Todo-List-App/blob/master/screenshots/testing_screenshots.png)
